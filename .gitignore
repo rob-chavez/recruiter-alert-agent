@@ -1,0 +1,61 @@
+# CRITICAL: Credentials and secrets (NEVER commit these!)
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+client_secret*.json
+
+# API Keys and tokens (extra safety)
+*api_key*
+*secret*
+*token*
+*credentials*
+!requirements*.txt
+!*_example.*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+*.pyc
+
+# Logs and tracking
+*.log
+recruiter_emails.json
+processed_emails.json
+agent.log
+
+# Deployment artifacts
+lambda_package/
+lambda_deployment.zip
+gcp_deploy/
+output.json
+output.txt
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Backup files
+*.bak
+*.backup
+*.tmp
